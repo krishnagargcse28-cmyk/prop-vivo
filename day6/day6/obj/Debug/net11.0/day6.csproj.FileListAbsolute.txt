@@ -1,0 +1,17 @@
+C:\propvivo\day6\day6\bin\Debug\net11.0\day6.exe
+C:\propvivo\day6\day6\bin\Debug\net11.0\day6.deps.json
+C:\propvivo\day6\day6\bin\Debug\net11.0\day6.runtimeconfig.json
+C:\propvivo\day6\day6\bin\Debug\net11.0\day6.runtimeconfig.dev.json
+C:\propvivo\day6\day6\bin\Debug\net11.0\day6.dll
+C:\propvivo\day6\day6\bin\Debug\net11.0\day6.pdb
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.GeneratedMSBuildEditorConfig.editorconfig
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.AssemblyInfoInputs.cache
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.AssemblyInfo.cs
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.csproj.CoreCompileInputs.cache
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.sourcelink.json
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.dll
+C:\propvivo\day6\day6\obj\Debug\net11.0\refint\day6.dll
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.pdb
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.genruntimeconfig.cache
+C:\propvivo\day6\day6\obj\Debug\net11.0\ref\day6.dll
+C:\propvivo\day6\day6\obj\Debug\net11.0\day6.csproj.Up2Date
