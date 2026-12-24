@@ -3,6 +3,7 @@ class Program
 {
     static void Main()
     {
+        //List<string> gg = new List<string>();
         try
         {
             Console.Write("Enter a number to divide 100 by: ");
@@ -38,4 +39,13 @@ class Program
             Console.WriteLine("Execution attempt finished. Cleaning up resources...");
         }
     }
+}
+class program
+{
+    static void main()
+    {
+        List<string> gg = new List<string>();
+    }
+    
+
 }
